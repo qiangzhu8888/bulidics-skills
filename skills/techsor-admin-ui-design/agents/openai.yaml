@@ -1,0 +1,4 @@
+interface:
+  display_name: "Techsor 管理画面UIデザイン"
+  short_description: "業務中心の管理画面・ダッシュボード設計、改善、実装、品質検証を支援"
+  default_prompt: "$techsor-admin-ui-design を使って、既存機能を維持しながら管理画面を改善してください。"
