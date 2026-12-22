@@ -6,6 +6,7 @@ Portable skills for implementing and operating BULIDICS integrations and Agentic
 
 | Skill | Purpose |
 |---|---|
+| `techsor-admin-ui-design` | Techsor製品の管理画面UI/UX設計、6つの改善原則、Cursor実装仕様書、視覚・機能QA。 |
 | `aimeet-ui-design` | Build and improve AiMeet exhibitor list/detail pages using bundled HTML/CSS references, a React card, and visual QA guidance. |
 | `integrate-1nce` | Implement 1NCE OAuth, SIM management, Historian REST retrieval, and telemetry webhooks for BUILDICS. |
 | `agentic-iot-architect` | Design, diagnose, and transform IoT systems using Agentic IoT concepts, including ZiFiSense ZETA Server API & MQTT integrations. |
@@ -99,3 +100,13 @@ The references summarize official documentation checked on 2026-10-30. Account-s
 見本は `assets/reference/index.html` と `assets/reference/exhibitor.html?slug=demo-01` です。利用環境のローカルHTTPプレビューで表示してください。掲載データはすべて架空で、本番APIへの接続やログイン・送信機能は実装先の既存機能を使用します。
 
 スキルの構造・見本JavaScript・見本の検索/詳細遷移/お気に入りは確認済みです。React部品の型チェック・ビルド、および対象アプリでのモバイル表示は実装先で確認してください。
+
+## Techsor 管理画面UIデザイン
+
+[techsor-admin-ui-design](skills/techsor-admin-ui-design/SKILL.md) は、AiMeet Portal管理画面、AiMeet Insight、BUILDICS、Agentic IoTなどの企業向け管理画面を業務中心に設計・改善する日本語スキルです。サイドナビ、トップ操作バー、業務総覧、データ可視化、カンバン、タイムラインの設計パターンと、デザインシステム、画面／機能QA、Cursor実装仕様書テンプレートを収録しています。
+
+`skills/techsor-admin-ui-design` を利用環境のスキルフォルダーに配置し、次のように依頼してください。
+
+> $techsor-admin-ui-design を使って、AiMeet Portalの主催者管理画面を改善してください。既存機能・API・権限を維持し、PCとモバイルで確認してください。
+
+公開出展者一覧／詳細には既存の `aimeet-ui-design` を優先します。両スキルは補完関係です。本スキルは設計・実装の指針であり、実環境での稼働確認を保証するものではありません。
