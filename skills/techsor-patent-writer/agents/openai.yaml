@@ -1,0 +1,6 @@
+interface:
+  display_name: "テクサー AI特許作成"
+  short_description: "発明の整理・先行技術調査から請求項、明細書、図面、解説資料を一貫作成"
+  default_prompt: "$techsor-patent-writer でこの発明の技術内容から日本特許出願用の草案と図解資料を作成してください。"
+policy:
+  allow_implicit_invocation: true
