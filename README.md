@@ -6,6 +6,7 @@ Portable skills for implementing and operating BULIDICS integrations and Agentic
 
 | Skill | Purpose |
 |---|---|
+| `techsor-patent-writer` | Draft Japanese patent consultation documents, claims, drawings, prior-art comparison, and explanatory materials. |
 | `aimeet-ui-design` | Build and improve AiMeet exhibitor list/detail pages using bundled HTML/CSS references, a React card, and visual QA guidance. |
 | `integrate-1nce` | Implement 1NCE OAuth, SIM management, Historian REST retrieval, and telemetry webhooks for BUILDICS. |
 | `agentic-iot-architect` | Design, diagnose, and transform IoT systems using Agentic IoT concepts, including ZiFiSense ZETA Server API & MQTT integrations. |
@@ -99,3 +100,7 @@ The references summarize official documentation checked on 2026-10-30. Account-s
 見本は `assets/reference/index.html` と `assets/reference/exhibitor.html?slug=demo-01` です。利用環境のローカルHTTPプレビューで表示してください。掲載データはすべて架空で、本番APIへの接続やログイン・送信機能は実装先の既存機能を使用します。
 
 スキルの構造・見本JavaScript・見本の検索/詳細遷移/お気に入りは確認済みです。React部品の型チェック・ビルド、および対象アプリでのモバイル表示は実装先で確認してください。
+
+## AI特許作成
+
+[techsor-patent-writer](skills/techsor-patent-writer/SKILL.md) は、日本特許の出願相談用草案、先行技術比較、請求項、図面、解説資料の作成・レビューを支援します。Codexでは `$techsor-patent-writer`、Cursorではスキルディレクトリへコピーして利用できます。公開版には個別の未公開発明や出願資料を含めません。特許性・出願の可否は弁理士に確認してください。
